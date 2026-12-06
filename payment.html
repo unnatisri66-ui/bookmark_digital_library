@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fee Payment | Bookmark Digital Library</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-badge">B</div>
+        <div>
+          <div class="brand-title">Bookmark Digital Library</div>
+          <div class="brand-sub">Rajroopur, Prayagraj</div>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="slots.html">Slots & Fees</a></li>
+        <li><a href="demo.html">Book Demo Day</a></li>
+        <li><a href="payment.html" class="active">Fee Payment</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <span class="pill">Existing Students</span>
+      <h1 class="section-title">Monthly Fee Submission</h1>
+      <p class="section-desc">
+        For existing students: pay on the library payment number, enter your seat details, and share your fee receipt screenshot on WhatsApp.
+      </p>
+    </div>
+  </div>
+
+  <section class="section" style="padding-top:12px;">
+    <div class="container">
+      <div class="card form-card">
+        <div class="notice-box">
+          <strong>Payment Number: <span id="paymentNumberText" style="color:var(--accent);">83188 24372</span></strong>
+          <button type="button" id="copyPayNumBtn" class="btn btn-secondary"
+                  style="padding:6px 12px; font-size:0.82rem; margin-left:8px;">
+            Copy Number
+          </button>
+          <p style="color:var(--text-secondary); font-size:0.86rem; margin-top:8px;">
+            Send your monthly fee to <strong>83188 24372</strong>, then submit your details and receipt screenshot below.
+          </p>
+        </div>
+
+        <form id="paymentForm">
+          <div class="form-group">
+            <label for="payerName">Student Name *</label>
+            <input type="text" id="payerName" class="form-control" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="payerPhone">Phone Number *</label>
+            <input type="tel" id="payerPhone" class="form-control" placeholder="10-digit mobile number" required />
+          </div>
+
+          <div class="form-group">
+            <label for="seatNumber">Seat Number (Seats 1 – 25) *</label>
+            <select id="seatNumber" class="form-control" required>
+              <option value="">-- Select Your Seat Number --</option>
+              <option value="Seat 1">Seat 1</option>
+              <option value="Seat 2">Seat 2</option>
+              <option value="Seat 3">Seat 3</option>
+              <option value="Seat 4">Seat 4</option>
+              <option value="Seat 5">Seat 5</option>
+              <option value="Seat 6">Seat 6</option>
+              <option value="Seat 7">Seat 7</option>
+              <option value="Seat 8">Seat 8</option>
+              <option value="Seat 9">Seat 9</option>
+              <option value="Seat 10">Seat 10</option>
+              <option value="Seat 11">Seat 11</option>
+              <option value="Seat 12">Seat 12</option>
+              <option value="Seat 13">Seat 13</option>
+              <option value="Seat 14">Seat 14</option>
+              <option value="Seat 15">Seat 15</option>
+              <option value="Seat 16">Seat 16</option>
+              <option value="Seat 17">Seat 17</option>
+              <option value="Seat 18">Seat 18</option>
+              <option value="Seat 19">Seat 19</option>
+              <option value="Seat 20">Seat 20</option>
+              <option value="Seat 21">Seat 21</option>
+              <option value="Seat 22">Seat 22</option>
+              <option value="Seat 23">Seat 23</option>
+              <option value="Seat 24">Seat 24</option>
+              <option value="Seat 25">Seat 25</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="receiptScreenshot">Fee Receipt Screenshot *</label>
+            <input type="file" id="receiptScreenshot" class="form-control" accept="image/*" required />
+            <div id="receiptPreviewWrap" style="display:none; margin-top:12px;">
+              <img id="receiptPreview" src="" alt="Fee Receipt Preview"
+                   style="max-height:220px; border-radius:10px; border:1px solid var(--border);" />
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-whatsapp" style="width:100%;">
+            Submit & Send Receipt on WhatsApp
+          </button>
+          <div id="paymentStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <a href="https://wa.me/918318824372?text=Hello%20Bookmark%20Digital%20Library%2C%20I%20have%20a%20query%20regarding%20fee%20payment."
+     target="_blank" rel="noopener" class="floating-wa">
+    💬 Ask Query
+  </a>
+
+  <footer>
+    <div class="container footer-bottom">
+      Bookmark Digital Library • 179, Rajroopur, Kesariya Road, Prayagraj
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

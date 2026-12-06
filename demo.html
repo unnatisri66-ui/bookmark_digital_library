@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Demo Day | Bookmark Digital Library</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-badge">B</div>
+        <div>
+          <div class="brand-title">Bookmark Digital Library</div>
+          <div class="brand-sub">Rajroopur, Prayagraj</div>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="slots.html">Slots & Fees</a></li>
+        <li><a href="demo.html" class="active">Book Demo Day</a></li>
+        <li><a href="payment.html">Fee Payment</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <span class="pill">Pre-Booking</span>
+      <h1 class="section-title">Register for a Demo Day</h1>
+      <p class="section-desc">
+        Pre-book your demo day by sharing your details, study purpose, preferred slot, and date.
+      </p>
+    </div>
+  </div>
+
+  <section class="section" style="padding-top:12px;">
+    <div class="container">
+      <div class="card form-card">
+        <form id="demoForm">
+          <div class="form-group">
+            <label for="studentName">Full Name *</label>
+            <input type="text" id="studentName" class="form-control" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="studentPhone">Mobile Number *</label>
+            <input type="tel" id="studentPhone" class="form-control" placeholder="10-digit mobile number" required />
+          </div>
+
+          <div class="form-group">
+            <label for="studyPurpose">Purpose of Joining the Library *</label>
+            <input type="text" id="studyPurpose" class="form-control"
+                   placeholder="e.g., Competitive exam prep, university/college study, self-study" required />
+          </div>
+
+          <div class="form-group">
+            <label for="demoSlot">Select Preferred Time Slot *</label>
+            <select id="demoSlot" class="form-control" required>
+              <option value="">-- Choose a Slot --</option>
+              <optgroup label="6 Hours (₹800/month)">
+                <option value="6 Hours (₹800/mo) - 7:00 AM to 1:00 PM">7:00 AM – 1:00 PM (6 hrs)</option>
+                <option value="6 Hours (₹800/mo) - 10:00 AM to 4:00 PM">10:00 AM – 4:00 PM (6 hrs)</option>
+                <option value="6 Hours (₹800/mo) - 2:00 PM to 8:00 PM">2:00 PM – 8:00 PM (6 hrs)</option>
+              </optgroup>
+              <optgroup label="8 Hours (₹1,000/month)">
+                <option value="8 Hours (₹1,000/mo) - 7:00 AM to 3:00 PM">7:00 AM – 3:00 PM (8 hrs)</option>
+                <option value="8 Hours (₹1,000/mo) - 10:00 AM to 6:00 PM">10:00 AM – 6:00 PM (8 hrs)</option>
+                <option value="8 Hours (₹1,000/mo) - 12:00 PM to 8:00 PM">12:00 PM – 8:00 PM (8 hrs)</option>
+              </optgroup>
+              <optgroup label="12 Hours (₹1,200/month)">
+                <option value="12 Hours (₹1,200/mo) - 7:00 AM to 7:00 PM">7:00 AM – 7:00 PM (12 hrs)</option>
+                <option value="12 Hours (₹1,200/mo) - 8:00 AM to 8:00 PM">8:00 AM – 8:00 PM (12 hrs)</option>
+                <option value="12 Hours (₹1,200/mo) - 9:00 AM to 9:00 PM">9:00 AM – 9:00 PM (12 hrs)</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="demoDate">Preferred Demo Date *</label>
+            <input type="date" id="demoDate" class="form-control" required />
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;">
+            Confirm Demo Pre-Booking via WhatsApp
+          </button>
+          <div id="demoStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <a href="https://wa.me/918318824372?text=Hello%20Bookmark%20Digital%20Library%2C%20I%20have%20a%20query%20about%20Demo%20Day."
+     target="_blank" rel="noopener" class="floating-wa">
+    💬 Ask Query
+  </a>
+
+  <footer>
+    <div class="container footer-bottom">
+      Bookmark Digital Library • 179, Rajroopur, Kesariya Road, Prayagraj
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
